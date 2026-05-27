@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <defs>
+    <linearGradient id="bbBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a1a1a"/>
+      <stop offset="100%" stop-color="#1e0f0f"/>
+    </linearGradient>
+  </defs>
+  <rect width="80" height="80" rx="16" fill="url(#bbBg)"/>
+  <!-- Oval body -->
+  <ellipse cx="40" cy="44" rx="22" ry="26" fill="#8b3a2a"/>
+  <!-- Body segments -->
+  <ellipse cx="40" cy="36" rx="22" ry="8" fill="#a04535" opacity="0.7"/>
+  <ellipse cx="40" cy="44" rx="20" ry="7" fill="#8b3a2a" opacity="0.7"/>
+  <ellipse cx="40" cy="52" rx="18" ry="7" fill="#7a2a20" opacity="0.7"/>
+  <ellipse cx="40" cy="60" rx="14" ry="7" fill="#6a2018" opacity="0.7"/>
+  <!-- Segment lines -->
+  <path d="M19 38 Q40 34 61 38" stroke="#6a2018" stroke-width="1.2" fill="none" opacity="0.6"/>
+  <path d="M20 46 Q40 42 60 46" stroke="#6a2018" stroke-width="1.2" fill="none" opacity="0.6"/>
+  <path d="M22 54 Q40 50 58 54" stroke="#6a2018" stroke-width="1.2" fill="none" opacity="0.5"/>
+  <!-- Head -->
+  <ellipse cx="40" cy="22" rx="14" ry="10" fill="#9a4030"/>
+  <!-- Eyes -->
+  <circle cx="34" cy="20" r="3.5" fill="#1a0a08"/>
+  <circle cx="46" cy="20" r="3.5" fill="#1a0a08"/>
+  <circle cx="34" cy="20" r="1.5" fill="#f4c15d" opacity="0.8"/>
+  <circle cx="46" cy="20" r="1.5" fill="#f4c15d" opacity="0.8"/>
+  <!-- Antennae -->
+  <path d="M34 13 Q28 7 22 4" stroke="#8b3a2a" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M46 13 Q52 7 58 4" stroke="#8b3a2a" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <!-- Front legs -->
+  <line x1="20" y1="30" x2="6" y2="22" stroke="#8b3a2a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="20" y1="36" x2="4" y2="34" stroke="#8b3a2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Middle legs -->
+  <line x1="20" y1="44" x2="4" y2="44" stroke="#7a2a20" stroke-width="2" stroke-linecap="round"/>
+  <!-- Rear legs -->
+  <line x1="20" y1="52" x2="6" y2="60" stroke="#7a2a20" stroke-width="2" stroke-linecap="round"/>
+  <line x1="60" y1="30" x2="74" y2="22" stroke="#8b3a2a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="60" y1="36" x2="76" y2="34" stroke="#8b3a2a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="60" y1="44" x2="76" y2="44" stroke="#7a2a20" stroke-width="2" stroke-linecap="round"/>
+  <line x1="60" y1="52" x2="74" y2="60" stroke="#7a2a20" stroke-width="2" stroke-linecap="round"/>
+  <!-- Shine -->
+  <ellipse cx="34" cy="32" rx="6" ry="10" fill="#fff" opacity="0.05"/>
+</svg>

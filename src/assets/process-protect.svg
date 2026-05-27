@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Shield -->
+  <path d="M32 6 L54 16 L54 34 C54 46 44 56 32 60 C20 56 10 46 10 34 L10 16 Z" stroke="#47b17f" stroke-width="2.5" fill="none"/>
+  <path d="M32 12 L48 20 L48 34 C48 43 41 51 32 55 C23 51 16 43 16 34 L16 20 Z" fill="#47b17f" opacity="0.08"/>
+  <!-- Check mark -->
+  <path d="M22 33 L29 40 L42 26" stroke="#f4c15d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

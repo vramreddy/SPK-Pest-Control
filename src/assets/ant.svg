@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <defs>
+    <linearGradient id="aBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1010"/>
+      <stop offset="100%" stop-color="#0e0808"/>
+    </linearGradient>
+  </defs>
+  <rect width="80" height="80" rx="16" fill="url(#aBg)"/>
+  <!-- Gaster (abdomen) -->
+  <ellipse cx="40" cy="58" rx="16" ry="18" fill="#c0392b"/>
+  <!-- Shine on gaster -->
+  <ellipse cx="35" cy="50" rx="6" ry="9" fill="#fff" opacity="0.07"/>
+  <!-- Petiole (waist segments) -->
+  <ellipse cx="40" cy="40" rx="5" ry="5" fill="#a93226"/>
+  <ellipse cx="40" cy="33" rx="4" ry="4" fill="#a93226"/>
+  <!-- Thorax -->
+  <ellipse cx="40" cy="27" rx="11" ry="9" fill="#c0392b"/>
+  <!-- Head -->
+  <circle cx="40" cy="16" r="11" fill="#c0392b"/>
+  <!-- Mandibles -->
+  <path d="M32 20 Q26 26 30 32" stroke="#8b1a14" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M48 20 Q54 26 50 32" stroke="#8b1a14" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- Eyes -->
+  <circle cx="33" cy="14" r="4" fill="#1a0808"/>
+  <circle cx="47" cy="14" r="4" fill="#1a0808"/>
+  <circle cx="33" cy="14" r="1.8" fill="#f4c15d" opacity="0.7"/>
+  <circle cx="47" cy="14" r="1.8" fill="#f4c15d" opacity="0.7"/>
+  <!-- Antennae -->
+  <path d="M36 7 Q28 0 20 -3" stroke="#c0392b" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  <path d="M44 7 Q52 0 60 -3" stroke="#c0392b" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  <circle cx="20" cy="-3" r="2.5" fill="#e74c3c"/>
+  <circle cx="60" cy="-3" r="2.5" fill="#e74c3c"/>
+  <!-- Front legs -->
+  <line x1="30" y1="24" x2="12" y2="16" stroke="#a93226" stroke-width="2" stroke-linecap="round"/>
+  <line x1="30" y1="28" x2="10" y2="26" stroke="#a93226" stroke-width="2" stroke-linecap="round"/>
+  <!-- Middle legs -->
+  <line x1="30" y1="32" x2="10" y2="36" stroke="#a93226" stroke-width="2" stroke-linecap="round"/>
+  <!-- Rear legs -->
+  <line x1="30" y1="38" x2="12" y2="48" stroke="#922b21" stroke-width="2" stroke-linecap="round"/>
+  <line x1="50" y1="24" x2="68" y2="16" stroke="#a93226" stroke-width="2" stroke-linecap="round"/>
+  <line x1="50" y1="28" x2="70" y2="26" stroke="#a93226" stroke-width="2" stroke-linecap="round"/>
+  <line x1="50" y1="32" x2="70" y2="36" stroke="#a93226" stroke-width="2" stroke-linecap="round"/>
+  <line x1="50" y1="38" x2="68" y2="48" stroke="#922b21" stroke-width="2" stroke-linecap="round"/>
+</svg>

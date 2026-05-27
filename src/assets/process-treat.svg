@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Spray bottle -->
+  <rect x="20" y="28" width="24" height="30" rx="5" fill="none" stroke="#47b17f" stroke-width="2.5"/>
+  <rect x="28" y="18" width="12" height="14" rx="4" fill="none" stroke="#47b17f" stroke-width="2.5"/>
+  <path d="M40 24 L50 20" stroke="#47b17f" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Spray mist -->
+  <circle cx="56" cy="14" r="2.5" fill="#f4c15d" opacity="0.8"/>
+  <circle cx="60" cy="20" r="2" fill="#f4c15d" opacity="0.6"/>
+  <circle cx="56" cy="24" r="1.5" fill="#f4c15d" opacity="0.5"/>
+  <circle cx="62" cy="27" r="1.5" fill="#f4c15d" opacity="0.4"/>
+  <circle cx="58" cy="10" r="1.5" fill="#f4c15d" opacity="0.3"/>
+  <!-- Label -->
+  <rect x="24" y="34" width="16" height="10" rx="2" fill="#47b17f" opacity="0.2"/>
+  <line x1="26" y1="37" x2="38" y2="37" stroke="#47b17f" stroke-width="1" opacity="0.6"/>
+  <line x1="26" y1="40" x2="36" y2="40" stroke="#47b17f" stroke-width="1" opacity="0.4"/>
+</svg>

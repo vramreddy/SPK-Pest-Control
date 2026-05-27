@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <defs>
+    <linearGradient id="tBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e4a38"/>
+      <stop offset="100%" stop-color="#0f2820"/>
+    </linearGradient>
+  </defs>
+  <rect width="80" height="80" rx="16" fill="url(#tBg)"/>
+  <!-- Termite body -->
+  <ellipse cx="40" cy="46" rx="16" ry="22" fill="#47b17f" opacity="0.85"/>
+  <!-- Head -->
+  <circle cx="40" cy="22" r="13" fill="#47b17f"/>
+  <!-- Mandibles -->
+  <path d="M32 28 Q26 34 28 40" stroke="#2a8a5a" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M48 28 Q54 34 52 40" stroke="#2a8a5a" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- Eyes -->
+  <circle cx="34" cy="20" r="3.5" fill="#0b2820"/>
+  <circle cx="46" cy="20" r="3.5" fill="#0b2820"/>
+  <circle cx="35" cy="19" r="1.5" fill="#f4c15d"/>
+  <circle cx="47" cy="19" r="1.5" fill="#f4c15d"/>
+  <!-- Antennae -->
+  <path d="M36 11 Q30 4 24 2" stroke="#47b17f" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  <path d="M44 11 Q50 4 56 2" stroke="#47b17f" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  <circle cx="24" cy="2" r="2" fill="#f4c15d"/>
+  <circle cx="56" cy="2" r="2" fill="#f4c15d"/>
+  <!-- Body segments -->
+  <ellipse cx="40" cy="38" rx="16" ry="6" fill="#2a8a5a" opacity="0.5"/>
+  <ellipse cx="40" cy="52" rx="14" ry="5" fill="#2a8a5a" opacity="0.4"/>
+  <!-- Legs -->
+  <line x1="26" y1="42" x2="14" y2="36" stroke="#47b17f" stroke-width="2" stroke-linecap="round"/>
+  <line x1="26" y1="48" x2="12" y2="48" stroke="#47b17f" stroke-width="2" stroke-linecap="round"/>
+  <line x1="26" y1="54" x2="14" y2="62" stroke="#47b17f" stroke-width="2" stroke-linecap="round"/>
+  <line x1="54" y1="42" x2="66" y2="36" stroke="#47b17f" stroke-width="2" stroke-linecap="round"/>
+  <line x1="54" y1="48" x2="68" y2="48" stroke="#47b17f" stroke-width="2" stroke-linecap="round"/>
+  <line x1="54" y1="54" x2="66" y2="62" stroke="#47b17f" stroke-width="2" stroke-linecap="round"/>
+</svg>
