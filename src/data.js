@@ -1,3 +1,13 @@
+import termiteIcon from './assets/termite.png';
+import cockroachIcon from './assets/cockroach.png';
+import rodentIcon from './assets/rodent.png';
+import bedBugIcon from './assets/bed-bug.png';
+import antIcon from './assets/ant.png';
+import processInspectIcon from './assets/process-inspect.svg';
+import processTreatIcon from './assets/process-treat.svg';
+import processProtectIcon from './assets/process-protect.svg';
+
+
 export const quickFacts = ['Same-day response', 'Eco-safe options', 'Home and commercial support'];
 
 export const services = [
@@ -7,7 +17,7 @@ export const services = [
     description:
       'Protect your home and property with targeted termite inspection and long-term prevention plans.',
     badge: '01',
-    icon: '/src/assets/termite.svg',
+    icon: termiteIcon,
     focus: 'Protect structures from hidden damage with inspections, treatment, and prevention planning.',
   },
   {
@@ -16,7 +26,7 @@ export const services = [
     description:
       'Eliminate hidden cockroach infestations in kitchens, cabinets, and commercial food spaces.',
     badge: '02',
-    icon: '/src/assets/cockroach.svg',
+    icon: cockroachIcon,
     focus: 'Remove hard-to-find activity in kitchens, food prep areas, storage spaces, and drains.',
   },
   {
@@ -25,7 +35,7 @@ export const services = [
     description:
       'Stop rat activity with safe removal, entry-point sealing guidance, and clean-up recommendations.',
     badge: '03',
-    icon: '/src/assets/rodent.svg',
+    icon: rodentIcon,
     focus: 'Reduce rodent entry points and support safe removal with practical prevention steps.',
   },
   {
@@ -34,7 +44,7 @@ export const services = [
     description:
       'Discreet and effective treatment for bedrooms, hostels, rentals, and hospitality spaces.',
     badge: '05',
-    icon: '/src/assets/bed-bug.svg',
+    icon: bedBugIcon,
     focus: 'Treat mattresses, beds, and sleeping areas with minimal disruption and clear follow-up.',
   },
   {
@@ -43,7 +53,7 @@ export const services = [
     description:
       'Stop ant trails at the source and keep workspaces and homes clean with practical treatment steps.',
     badge: '06',
-    icon: '/src/assets/ant.svg',
+    icon: antIcon,
     focus: 'Stop trail activity at the source and keep domestic and commercial spaces clean.',
   },
 ];
@@ -155,22 +165,23 @@ export const locations = [
   'Reddy Palem',
   'Gujjana Gundla',
   'Vasavi Nagar',
+  'Vasavi Nagar',
 ];
 
 export const processSteps = [
   {
     title: 'Inspect',
-    icon: '/src/assets/process-inspect.svg',
+    icon: processInspectIcon,
     text: 'We identify the infestation pattern, entry points, and the affected zones before any treatment begins.',
   },
   {
     title: 'Treat',
-    icon: '/src/assets/process-treat.svg',
+    icon: processTreatIcon,
     text: 'We apply a targeted plan matched to the pest type, property size, and safety requirements.',
   },
   {
     title: 'Protect',
-    icon: '/src/assets/process-protect.svg',
+    icon: processProtectIcon,
     text: 'We share follow-up guidance and prevention tips to help reduce the chance of repeat problems.',
   },
 ];
